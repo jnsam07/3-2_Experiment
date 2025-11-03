@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\20211336\lab1\simulation\modelsim
+vbin7seg
+ISlHaQi46c=g3>KSLkhEM^2
+VIeK`H32V5gZ]n1zBFYcjL3
+Z1 dC:\20211336\lab1\simulation\modelsim
+w1725865509
+8C:/20211336/lab1/bin7seq.v
+FC:/20211336/lab1/bin7seq.v
+L0 1
+Z2 OV;L;10.1d;51
+r1
+31
+Z3 o-vlog01compat -work work -O0
+Z4 !s92 -vlog01compat -work work +incdir+C:/20211336/lab1 -O0
+!i10b 1
+!s100 W::cEbkcC1dLBhQij>N0C3
+!s85 0
+!s108 1727071710.752000
+!s107 C:/20211336/lab1/bin7seq.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/20211336/lab1|C:/20211336/lab1/bin7seq.v|
+!s101 -O0
+vcounter4
+IPnbgDPmLGZETnU<@[H[Yf3
+VND^Ul5bWUiGY^A?Acz6;@2
+R1
+w1725865467
+8C:/20211336/lab1/counter4.v
+FC:/20211336/lab1/counter4.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 XPnKFMHlTU<i;d3[fc;d62
+!s85 0
+!s108 1727071710.721000
+!s107 C:/20211336/lab1/counter4.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/20211336/lab1|C:/20211336/lab1/counter4.v|
+!s101 -O0
+vlab1
+Iod2=?kF?``YVBTVfzFZ<o3
+VLb@D`Qh[SnSiQz66mZW;X0
+R1
+w1725865556
+8C:/20211336/lab1/lab1.v
+FC:/20211336/lab1/lab1.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 Z8579WW?:B7>IKRI@TaNj0
+!s85 0
+!s108 1727071710.799000
+!s107 C:/20211336/lab1/lab1.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/20211336/lab1|C:/20211336/lab1/lab1.v|
+!s101 -O0
+vlab1_tb
+!i10b 1
+!s100 Im@@cOHnS2]k<Zo[F`BX]3
+I`b0E_H^<Rl[IcMW7GB7P40
+VdO]ZRJZ:5FGg2UXEPToZj0
+R1
+w1725865773
+8C:/20211336/lab1/lab1_tb.v
+FC:/20211336/lab1/lab1_tb.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1727071710.830000
+!s107 C:/20211336/lab1/lab1_tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/20211336/lab1|C:/20211336/lab1/lab1_tb.v|
+!s101 -O0
+R3
+R4

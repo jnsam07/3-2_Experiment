@@ -1,0 +1,45 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\20201673\lab1\simulation\modelsim
+vlab1
+Id;8@mC_l>@hCHl1C4W5bX1
+VLb@D`Qh[SnSiQz66mZW;X0
+Z1 dC:\20201673\lab1\simulation\modelsim
+w1726814269
+8lab1.vo
+Flab1.vo
+L0 31
+Z2 OV;L;10.1d;51
+r1
+31
+Z3 o-vlog01compat -work work -O0
+!i10b 1
+!s100 n2Lh_Imadcbi1E08zW]eI2
+!s85 0
+!s108 1726814287.529000
+!s107 lab1.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|lab1.vo|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+. -O0
+vlab1_tb
+!i10b 1
+!s100 MHPbneaFMJV2YS>L3U@nc1
+IP`URBc>S_Cad:g[W66om21
+VdO]ZRJZ:5FGg2UXEPToZj0
+R1
+w1726813958
+8C:/20201673/lab1/lab1_tb.v
+FC:/20201673/lab1/lab1_tb.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1726814287.592000
+!s107 C:/20201673/lab1/lab1_tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/20201673/lab1|C:/20201673/lab1/lab1_tb.v|
+!s101 -O0
+R3
+!s92 -vlog01compat -work work +incdir+C:/20201673/lab1 -O0

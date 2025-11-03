@@ -1,0 +1,8 @@
+module lab4 (led, clk, clk_n, mode_ext)
+
+output reg [3:0] 	led;
+input 				clk, clk_n, mode_ext;
+wire 					mode;
+
+// For Simulation
+fsm FSM (,led(led), .clk(clk), .clk_n(clk_n), mode_ext(mode_ext))

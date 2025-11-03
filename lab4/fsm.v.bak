@@ -1,0 +1,77 @@
+module fsm (led, clk, clk_n, mode_ext);
+
+output reg [3:0] 	led;
+input 				clk, clk_n, mode_ext;
+
+reg [1:0] 			state, next_state;
+reg					mode, flag;
+
+parameter TIME = 2'b00;
+parameter ALARM = 2'b01;
+parameter SW = 2'b10;
+parameter TC = 2'b11;
+
+//pulse generator
+always @(posedge clk or negedge clr_n)
+begin
+	if( !clr_n)
+		begin
+			flag <= 0;
+			mode <= 0;
+		end
+	
+	else if(mode_ext ==1 && flag == 0)
+		begin
+			mode <= 1;
+			flag <= 1;
+		end
+
+	else if ( mode_ext ==0)
+		begin
+			mode <= 0;
+			flag <= 0;
+		end
+	
+	else
+		begin
+			mode <= 0;
+			flag <= flag;
+		end
+end
+
+// state transition logic
+always @(posedge clk or negedge rst_n)
+begin
+	if(!clk_n) state <= TIME;
+	else state <= next_state;
+end
+
+// next state combinational logic
+always @(state or mode)
+begin
+	case (state)
+		TIME: 	if(mode == 1b'0) next_state <= TIME;
+					else next_state <= ALARM;
+		
+		ALARM: 	if(mode == 1b'0) next_state <= ALARM;
+					else next_state <= SW;
+		
+		SW: 		if(mode == 1b'0) next_state <= SW;
+					else next_state <= TC;
+		
+		TC: 		if(mode == 1b'0) next_state <= TC;
+					else next_state <= TIME;
+	endcase
+end
+
+//generate output logic (b_out)
+always @(state)
+begin
+	case(state)
+		TIME : led <= 4'b0001;
+		ALARM : led <= 4'b0010;
+		SW : led <= 4'b0100;
+		TC : led <= 4'b1000;
+	endcase
+end
+endmodule

@@ -1,0 +1,45 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\dongl\Documents\GitHub\6th_semester\Advanced_Electronic_Engineering_Lab\20192527-LDK-QUARTUS\lab5\simulation\modelsim
+vlab5
+I;9n]<`ZnCTbo;`DWJ?K8h3
+V3;C_mIGc7_iDPFobjAULW1
+Z1 dC:\Users\dongl\Documents\GitHub\6th_semester\Advanced_Electronic_Engineering_Lab\20192527-LDK-QUARTUS\lab5\simulation\modelsim
+w1728743018
+8lab5.vo
+Flab5.vo
+L0 31
+Z2 OV;L;10.1d;51
+r1
+31
+Z3 o-vlog01compat -work work -O0
+!i10b 1
+!s100 ozj7IiJkHG6LBS9W:c7?M3
+!s85 0
+!s108 1728743074.288000
+!s107 lab5.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|lab5.vo|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+. -O0
+vlab5_tb
+!i10b 1
+!s100 LW:0z7;14laXbMF>15EN`0
+Ieia8X>[MC8d^9cVAEoOD23
+VS``Z9k04zE9ecM5aN=`>K2
+R1
+w1728742984
+8C:/Users/dongl/Documents/GitHub/6th_semester/Advanced_Electronic_Engineering_Lab/20192527-LDK-QUARTUS/lab5/lab5_tb.v
+FC:/Users/dongl/Documents/GitHub/6th_semester/Advanced_Electronic_Engineering_Lab/20192527-LDK-QUARTUS/lab5/lab5_tb.v
+L0 3
+R2
+r1
+!s85 0
+31
+!s108 1728743074.345000
+!s107 C:/Users/dongl/Documents/GitHub/6th_semester/Advanced_Electronic_Engineering_Lab/20192527-LDK-QUARTUS/lab5/lab5_tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/dongl/Documents/GitHub/6th_semester/Advanced_Electronic_Engineering_Lab/20192527-LDK-QUARTUS/lab5|C:/Users/dongl/Documents/GitHub/6th_semester/Advanced_Electronic_Engineering_Lab/20192527-LDK-QUARTUS/lab5/lab5_tb.v|
+!s101 -O0
+R3
+!s92 -vlog01compat -work work +incdir+C:/Users/dongl/Documents/GitHub/6th_semester/Advanced_Electronic_Engineering_Lab/20192527-LDK-QUARTUS/lab5 -O0
